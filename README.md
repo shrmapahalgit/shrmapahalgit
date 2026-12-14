@@ -23,40 +23,76 @@
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🤖 Avsarathi.ai</h3>
+<div align="center">
 
-<p align="center">
-AI-driven scheme matching for marginalized entrepreneurs.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:082F49,100:172554&height=12&section=header" width="100%"/>
+
+<br/>
+
+<h1>01</h1>
+
+<h2>🤖 Avsarathi.ai</h2>
+
+<h4>AI-POWERED SCHEME MATCHING</h4>
+
+<p>
+Turning complex government schemes into accessible opportunities for marginalized entrepreneurs through intelligent AI-based matching.
 </p>
 
-<p align="center">
-<code>AI</code> <code>NLP</code> <code>Scheme Recommendation</code>
-</p>
+<br/>
 
-<p align="center">
+<img src="https://img.shields.io/badge/AI-0C4A6E?style=for-the-badge&logo=googlecloud&logoColor=7DD3FC"/>
+<img src="https://img.shields.io/badge/NLP-312E81?style=for-the-badge&logoColor=C4B5FD"/>
+
+<br/><br/>
+
 <a href="https://github.com/shrmapahalgit/Avsarathi.ai">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-11151e?style=for-the-badge&logo=github&logoColor=white" alt="View Avsarathi project"/>
+<img src="https://img.shields.io/badge/VIEW_ON_GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-</p>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:082F49,100:172554&height=5&section=footer" width="100%"/>
+
+</div>
 
 </td>
+
 <td width="50%" valign="top">
 
-<h3 align="center">🌱 FoodFlow</h3>
+<div align="center">
 
-<p align="center">
-Food Supply Chain Management System.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14532D,100:164E63&height=12&section=header" width="100%"/>
+
+<br/>
+
+<h1>02</h1>
+
+<h2>🌱 FoodFlow</h2>
+
+<h4>FOOD SUPPLY CHAIN MANAGEMENT</h4>
+
+<p>
+A full-stack application designed to manage food supply chain operations, inventory, suppliers and orders.
 </p>
 
-<p align="center">
-<code>Java</code> <code>Spring Boot</code> <code>MySQL</code>
-</p>
+<br/>
 
-<p align="center">
+<img src="https://img.shields.io/badge/JAVA-78350F?style=for-the-badge&logo=openjdk&logoColor=FBBF24"/>
+<img src="https://img.shields.io/badge/SPRING_BOOT-14532D?style=for-the-badge&logo=springboot&logoColor=86EFAC"/>
+<img src="https://img.shields.io/badge/MYSQL-164E63?style=for-the-badge&logo=mysql&logoColor=67E8F9"/>
+
+<br/><br/>
+
 <a href="https://github.com/shrmapahalgit/Supply-Chain-Management-System">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-11151e?style=for-the-badge&logo=github&logoColor=white" alt="View FoodFlow project"/>
+<img src="https://img.shields.io/badge/VIEW_ON_GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-</p>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14532D,100:164E63&height=5&section=footer" width="100%"/>
+
+</div>
 
 </td>
 </tr>
