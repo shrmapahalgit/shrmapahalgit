@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="510" viewBox="0 0 1500 510" role="img" aria-labelledby="title desc">
+  <title id="title">Hey there, I'm Pahal Sharma</title>
+  <desc id="desc">Dark rounded developer profile banner with subtle dotted background, gradient name, role, and profile details.</desc>
+  <defs>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#61d9e8"/>
+      <stop offset="48%" stop-color="#9b83ed"/>
+      <stop offset="100%" stop-color="#e66bbd"/>
+    </linearGradient>
+    <linearGradient id="pillText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#66d8e8"/>
+      <stop offset="55%" stop-color="#a28af0"/>
+      <stop offset="100%" stop-color="#e678c2"/>
+    </linearGradient>
+    <pattern id="dots" width="38" height="38" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#777" opacity=".16"/>
+    </pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="0.5"/></filter>
+  </defs>
+  <rect width="1500" height="510" fill="#0d1117"/>
+  <rect x="24" y="15" width="1452" height="480" rx="40" fill="#0b0b0b" stroke="#292929" stroke-width="1.5"/>
+  <rect x="25" y="16" width="1450" height="478" rx="39" fill="url(#dots)"/>
+  <text x="750" y="132" fill="#a6a6a6" font-family="monospace" font-size="19" font-weight="700" letter-spacing="9" text-anchor="middle">H E Y   T H E R E ,   I ' M</text>
+  <text x="750" y="245" fill="url(#name)" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="800" letter-spacing="1.5" text-anchor="middle">PAHAL SHARMA</text>
+  <text x="750" y="310" fill="#dedede" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="600" text-anchor="middle">AI/ML  /  Software Engineering  /  Cybersecurity  /  Technology Consulting</text>
+  <line x1="25" y1="357" x2="1475" y2="357" stroke="#242424" stroke-width="1"/>
+  <rect x="315" y="380" width="870" height="57" rx="16" fill="#0c0c0c" stroke="#343434" stroke-width="1.2"/>
+  <text x="345" y="417" fill="#39d5a0" font-family="monospace" font-size="26" font-weight="700">›</text>
+  <text x="378" y="417" fill="#e8e8e8" font-family="monospace" font-size="23" font-weight="600">Exploring AI/ML, Cybersecurity &amp; Software Development</text>
+  <rect x="410" y="452" width="340" height="42" rx="21" fill="#111111" stroke="#3a3a3a" stroke-width="1.2"/>
+  <text x="580" y="479" fill="url(#pillText)" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">B.Tech CSE · Manipal University Jaipur</text>
+  <rect x="765" y="452" width="325" height="42" rx="21" fill="#111111" stroke="#3a3a3a" stroke-width="1.2"/>
+  <text x="927" y="479" fill="#d6d6d6" font-family="monospace" font-size="16" font-weight="600" text-anchor="middle">OPEN TO LEARNING &amp; COLLABORATION</text>
+</svg>
