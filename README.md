@@ -16,7 +16,7 @@
 ---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090b10,100:17152e&height=65&section=header&text=FEATURED%20PROJECTS&fontSize=24&fontColor=67E8F9&animation=fadeIn" width="100%" alt="Featured Projects"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090b10,100:17152e&height=65&section=header&text=FEATURED%20PROJECTS&fontSize=24&fontColor=67E8F9" width="100%" alt="Featured Projects"/>
 </div>
 
 <table>
@@ -25,61 +25,34 @@
 
 <div align="center">
 
-<table width="100%">
-<tr>
-<td bgcolor="#15151B">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:082F49,100:172554&height=12&section=header" width="100%"/>
 
-<p>
-<img src="https://img.shields.io/badge/01-7C3AED?style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-25213A?style=flat-square&logoColor=A78BFA"/>
-</p>
+<br/>
+
+<h1>01</h1>
 
 <h2>🤖 Avsarathi.ai</h2>
 
-<p><b><sub><font color="#C4B5FD">AI-DRIVEN SCHEME MATCHING PLATFORM</font></sub></b></p>
+<h4>AI-POWERED SCHEME MATCHING</h4>
 
 <p>
-An AI-powered decision and routing platform that translates entrepreneurs' natural-language requirements into relevant government scheme recommendations and guides them towards suitable channel partners.
-</p>
-
-<hr/>
-
-<table width="100%">
-<tr>
-<td align="center">
-<h2><font color="#A78BFA">AI</font></h2>
-<sub>SCHEME MATCHING</sub>
-</td>
-<td align="center">
-<h2><font color="#A78BFA">NLP</font></h2>
-<sub>USER REQUIREMENTS</sub>
-</td>
-<td align="center">
-<h2><font color="#A78BFA">API</font></h2>
-<sub>PARTNER ROUTING</sub>
-</td>
-</tr>
-</table>
-
-<p>
-<img src="https://img.shields.io/badge/LangGraph-35265B?style=flat-square&logoColor=C4B5FD"/>
-<img src="https://img.shields.io/badge/FastAPI-164E63?style=flat-square&logo=fastapi&logoColor=67E8F9"/>
-<img src="https://img.shields.io/badge/Gemini-312E81?style=flat-square"/>
-<img src="https://img.shields.io/badge/Next.js-27272A?style=flat-square&logo=nextdotjs&logoColor=FFFFFF"/>
+Turning complex government schemes into accessible opportunities for marginalized entrepreneurs through intelligent AI-based matching.
 </p>
 
 <br/>
 
+<img src="https://img.shields.io/badge/AI-0C4A6E?style=for-the-badge&logo=googlecloud&logoColor=7DD3FC"/>
+<img src="https://img.shields.io/badge/NLP-312E81?style=for-the-badge&logoColor=C4B5FD"/>
+
+<br/><br/>
+
 <a href="https://github.com/shrmapahalgit/Avsarathi.ai">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_ON_GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-</td>
-</tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:082F49,100:172554&height=5&section=footer" width="100%"/>
 
 </div>
 
@@ -89,61 +62,35 @@ An AI-powered decision and routing platform that translates entrepreneurs' natur
 
 <div align="center">
 
-<table width="100%">
-<tr>
-<td bgcolor="#151A18">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14532D,100:164E63&height=12&section=header" width="100%"/>
 
-<p>
-<img src="https://img.shields.io/badge/02-059669?style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/badge/FULL_STACK_DEVELOPMENT-17352D?style=flat-square"/>
-</p>
+<br/>
+
+<h1>02</h1>
 
 <h2>🌱 FoodFlow</h2>
 
-<p><b><sub><font color="#86EFAC">FOOD SUPPLY CHAIN MANAGEMENT SYSTEM</font></sub></b></p>
+<h4>FOOD SUPPLY CHAIN MANAGEMENT</h4>
 
 <p>
-A full-stack web application designed to streamline food supply chain operations through supplier management, product tracking, inventory control and order management.
-</p>
-
-<hr/>
-
-<table width="100%">
-<tr>
-<td align="center">
-<h2><font color="#4ADE80">01</font></h2>
-<sub>SUPPLIERS</sub>
-</td>
-<td align="center">
-<h2><font color="#4ADE80">02</font></h2>
-<sub>INVENTORY</sub>
-</td>
-<td align="center">
-<h2><font color="#4ADE80">03</font></h2>
-<sub>ORDERS</sub>
-</td>
-</tr>
-</table>
-
-<p>
-<img src="https://img.shields.io/badge/Java_21-78350F?style=flat-square&logo=openjdk&logoColor=FBBF24"/>
-<img src="https://img.shields.io/badge/Spring_Boot-14532D?style=flat-square&logo=springboot&logoColor=86EFAC"/>
-<img src="https://img.shields.io/badge/MySQL-164E63?style=flat-square&logo=mysql&logoColor=67E8F9"/>
-<img src="https://img.shields.io/badge/Thymeleaf-365314?style=flat-square"/>
+A full-stack application designed to manage food supply chain operations, inventory, suppliers and orders.
 </p>
 
 <br/>
 
+<img src="https://img.shields.io/badge/JAVA-78350F?style=for-the-badge&logo=openjdk&logoColor=FBBF24"/>
+<img src="https://img.shields.io/badge/SPRING_BOOT-14532D?style=for-the-badge&logo=springboot&logoColor=86EFAC"/>
+<img src="https://img.shields.io/badge/MYSQL-164E63?style=for-the-badge&logo=mysql&logoColor=67E8F9"/>
+
+<br/><br/>
+
 <a href="https://github.com/shrmapahalgit/Supply-Chain-Management-System">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-059669?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_ON_GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-</td>
-</tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14532D,100:164E63&height=5&section=footer" width="100%"/>
 
 </div>
 
@@ -154,7 +101,7 @@ A full-stack web application designed to streamline food supply chain operations
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090b10,100:17152e&height=65&section=header&text=CURRENTLY%20EXPLORING&fontSize=24&fontColor=A78BFA&animation=fadeIn" width="100%" alt="Currently Exploring"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090b10,100:17152e&height=65&section=header&text=CURRENTLY%20EXPLORING&fontSize=24&fontColor=A78BFA" width="100%" alt="Currently Exploring"/>
 </div>
 
 <div align="center">
@@ -170,7 +117,7 @@ A full-stack web application designed to streamline food supply chain operations
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090b10,100:17152e&height=65&section=header&text=LET'S%20CONNECT&fontSize=24&fontColor=F472B6&animation=fadeIn" width="100%" alt="Let's Connect"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090b10,100:17152e&height=65&section=header&text=LET'S%20CONNECT&fontSize=24&fontColor=F472B6" width="100%" alt="Let's Connect"/>
 </div>
 
 <div align="center">
