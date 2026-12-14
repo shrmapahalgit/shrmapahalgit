@@ -1,30 +1,18 @@
 
-<!--
-  Profile README for github.com/shrmapahalgit
--->
-
 <div align="center">
 
-<img src="pahal-profile-hero.svg" width="100%" alt="Pahal Sharma - Developer Profile"/>
+<img src="pahal-profile-hero.gif" width="100%" alt="Pahal Sharma - Animated Developer Profile"/>
 
 <br/><br/>
 
-<a href="YOUR_PORTFOLIO_LINK">
-<img src="https://img.shields.io/badge/Portfolio-181818?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>&nbsp;
-<a href="https://www.linkedin.com/in/pahal-sharma-0207b5373/">
-<img src="https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>&nbsp;
-<a href="mailto:shrmapahal@gmail.com">
-<img src="https://img.shields.io/badge/Email-181818?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>&nbsp;
-<a href="YOUR_TELEGRAM_LINK">
-<img src="https://img.shields.io/badge/Telegram-181818?style=for-the-badge&logo=telegram&logoColor=26A5E4"/>
-</a>
+<a href="YOUR_PORTFOLIO_LINK"><img src="portfolio.svg" height="46" alt="Portfolio"/></a>&nbsp;
+<a href="https://www.linkedin.com/in/pahal-sharma-0207b5373/"><img src="linkedin.svg" height="46" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:shrmapahal@gmail.com"><img src="email.svg" height="46" alt="Email"/></a>&nbsp;
+<a href="YOUR_TELEGRAM_LINK"><img src="telegram.svg" height="46" alt="Telegram"/></a>
 
 <br/><br/>
 
-Computer Science undergraduate at **Manipal University Jaipur**, exploring the intersection of technology, innovation and problem-solving. Interested in building impactful software solutions while exploring AI/ML, Software Engineering, Cybersecurity and Technology Consulting.
+Computer Science undergraduate at **Manipal University Jaipur**, exploring the intersection of technology, innovation and problem-solving.
 
 </div>
 
@@ -34,18 +22,14 @@ Computer Science undergraduate at **Manipal University Jaipur**, exploring the i
 
 <div align="center">
 
-<a href="https://github.com/shrmapahalgit/Avsarathi.ai">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=shrmapahalgit&repo=Avsarathi.ai&theme=tokyonight&hide_border=true" width="49%" alt="Avsarathi.ai"/>
-</a><a href="https://github.com/shrmapahalgit/Supply-Chain-Management-System">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=shrmapahalgit&repo=Supply-Chain-Management-System&theme=tokyonight&hide_border=true" width="49%" alt="FoodFlow"/>
-</a>
+<a href="https://github.com/shrmapahalgit/Avsarathi.ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shrmapahalgit&repo=Avsarathi.ai&theme=tokyonight&hide_border=true" width="49%" alt="Avsarathi.ai"/></a><a href="https://github.com/shrmapahalgit/Supply-Chain-Management-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shrmapahalgit&repo=Supply-Chain-Management-System&theme=tokyonight&hide_border=true" width="49%" alt="FoodFlow"/></a>
 
 </div>
 
 | Project | Description |
 |:---|:---|
-| [**Avsarathi.ai**](https://github.com/shrmapahalgit/Avsarathi.ai) | AI-driven government scheme matching platform developed as part of Smart India Hackathon 2026. |
-| [**FoodFlow**](https://github.com/shrmapahalgit/Supply-Chain-Management-System) | Food Supply Chain Management System for managing suppliers, inventory, orders and operations. |
+| [**Avsarathi.ai**](https://github.com/shrmapahalgit/Avsarathi.ai) | AI-driven government scheme matching platform developed for Smart India Hackathon 2026. |
+| [**FoodFlow**](https://github.com/shrmapahalgit/Supply-Chain-Management-System) | Food Supply Chain Management System for suppliers, inventory, orders and operations. |
 
 <p align="center">
 <a href="https://github.com/shrmapahalgit?tab=repositories">Explore all repositories →</a>
@@ -81,9 +65,5 @@ Always open to learning, collaborating and building something meaningful!
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:d66efd&height=150&section=footer&text=THANKS%20FOR%20VISITING!&fontSize=27&fontColor=ffffff&fontAlignY=60" width="100%" alt="Thanks for visiting"/>
 
 <i>Thanks for stopping by! Let's build something meaningful together. ✨</i>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=shrmapahalgit&label=PROFILE%20VIEWS&color=8B7CF6&style=flat-square" alt="Profile views"/>
 
 </div>
